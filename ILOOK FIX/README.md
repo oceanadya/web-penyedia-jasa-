@@ -19,3 +19,4 @@ Satu spreadsheet akan otomatis memiliki dua sheet: `Customer` untuk data custome
 - Dari detail vendor, pilih paket lalu tekan **Tambah ke Keranjang**. Isi keranjang tersimpan di browser yang sama; jumlah tamu untuk paket catering mengikuti batas minimum paket.
 - Tombol **Pesan paket** di keranjang melanjutkan ke alur pemesanan yang sudah ada. Login tetap diperlukan untuk melanjutkan pesanan dan pembayaran.
 - Keranjang dapat berisi beberapa vendor, tetapi pemesanan diproses satu paket setiap kali. Total keranjang belum memasukkan biaya layanan; biaya tersebut dihitung pada alur pemesanan.
+[🌐 Kunjungi Website iLook](https://ilookwebpenyediajasa.netlify.app/)
